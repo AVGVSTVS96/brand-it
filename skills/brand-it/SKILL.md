@@ -1,6 +1,6 @@
 ---
 name: brand-it
-description: Bassim's way of branding a project, from the name to the wordmark, palette, type, site, link preview, README header, launch post and launch video, each project its own look, drawn from real references and built as code. Use when naming a project, or making or extending a brand, logo, wordmark, palette, landing page, OG image, favicon, README header, launch post or launch video for one of Bassim's projects, or when asked to "brand it".
+description: 'Bassim''s way of branding a project, each its own look, drawn from real references and built as code: name, wordmark, palette, type, site, link preview, README header, launch post and video. Use when naming or branding one of his projects or making any of those pieces, or when asked to "brand it".'
 ---
 
 # brand it
